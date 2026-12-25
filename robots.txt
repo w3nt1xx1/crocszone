@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://crocszone.netlify.app/sitemap.xml
+Sitemap: https://w3nt1xx1.github.io/crocszone/sitemap.xml
